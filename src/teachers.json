@@ -1,0 +1,9 @@
+{
+  "teachers": [
+    {
+      "username": "teacher",
+      "salt": "06d8ac0f1688462ef4f6d65fdf8031a4",
+      "password_hash": "LGmwl2yuKO2bNGja+UovSiFbcWZfbvTIz5eCzxx4QUo="
+    }
+  ]
+}
